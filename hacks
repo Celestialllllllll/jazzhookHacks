@@ -20,7 +20,7 @@
     },
      {
       "id": "fatality",
-      "name": "fatality.winCSGO",
+      "name": "fatality.win",
       "game": "Counter-Strike: Global Offensive",
       "description": "FatalityWin AKA fatality recompile",
       "version": "1.0",
